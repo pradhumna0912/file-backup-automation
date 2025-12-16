@@ -1,0 +1,5 @@
+{
+  "source_directory": "data",
+  "backup_directory": "backup",
+  "retention_days": 7
+}
